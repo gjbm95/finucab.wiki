@@ -3,3 +3,5 @@
 A continuación, se muestra un enlace en el cual se muestra el Documento de Especificación de Requerimientos (ERS) actual del proyecto FIN-UCAB. En este se muestra cada una de las características acerca de las funcionalidades que se implementarán en el software, así como las condiciones que se deben tomar en cuenta para ello.
 
 ![](https://preview.ibb.co/hwsrBQ/Barra_Documento.png)
+
+![](https://image.ibb.co/kt7V5k/Foto_ERS.png)
