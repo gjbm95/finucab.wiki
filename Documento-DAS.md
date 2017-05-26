@@ -4,3 +4,9 @@ A continuación, se muestra un enlace en el cual se muestra el Documento de Arqu
 
 ![](https://preview.ibb.co/hwsrBQ/Barra_Documento.png)
 [![Documento DAS - Primera Entrega](https://image.ibb.co/hrfpy5/Foto_DAS.png)](https://www.dropbox.com/s/0w4b4h44d12aw95/Documento%20DAS%20-%20Segunda%20Entrega.pdf?dl=0)
+
+![Anexos](https://preview.ibb.co/ksAiFv/Barra_Anexos.png)
+
+* [Diagrama - Vista Lógica](https://www.dropbox.com/s/dbmiz5kt0fh4kvp/Vista%20Logica.jpg?dl=0)
+
+
