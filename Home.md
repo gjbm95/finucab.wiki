@@ -9,7 +9,10 @@ Fin-UCAB está dirigido al público general que tenga la necesidad concreta de i
 * Sistema Operativo: Android (Mínimo 2.3 / Máximo 7.1)
 * Idioma: Español
 
-## Equipo de Desarrollo
+## Equipo de Desarrollo (Primera y Segunda Entrega)
 
 ![](https://preview.ibb.co/iX33Qk/Integrantes.png)
 
+## Equipo de Desarrollo (Tercera Entrega)
+
+![](https://preview.ibb.co/c63EQv/Integrantes_Tercera_Entrega.png)
