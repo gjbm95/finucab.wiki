@@ -5,7 +5,7 @@ Es una aplicación dedicada a la gestión personalizada de las finanzas de sus u
 
 Fin-UCAB está dirigido al público general que tenga la necesidad concreta de información sobre finanzas personales las cuales necesita procesar y analizar.
 
-(ACTUALIZADO PARA LA TERCERA ENTREGA - 02/07/2017)
+**(ACTUALIZADO PARA LA TERCERA ENTREGA - 02/07/2017)**
 
 ![](https://preview.ibb.co/jcTdQk/Barra_Caracteristicas.png)
 * Sistema Operativo: Android (Mínimo 2.3 / Máximo 7.1)
