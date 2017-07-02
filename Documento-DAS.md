@@ -2,6 +2,8 @@
 
 A continuación, se muestra un enlace en el cual se muestra el Documento de Arquitectura de Software (DAS) actual del proyecto FIN-UCAB. En este se muestra cada una de las características acerca de la manera en como que se implementarán en el software, así como las condiciones que se deben tomar en cuenta para ello.
 
+**(ACTUALIZADO PARA LA TERCERA ENTREGA - 02/07/2017)**
+
 ![](https://preview.ibb.co/hwsrBQ/Barra_Documento.png)
 [![Documento DAS - Tercera Entrega](https://image.ibb.co/hrfpy5/Foto_DAS.png)](https://www.dropbox.com/s/v6zq5900ahy6hia/Documento%20DAS%20-%20Tercera%20Entrega.pdf?dl=0)
 
